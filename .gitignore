@@ -1,0 +1,10 @@
+﻿env/
+venv/
+__pycache__/
+*.pdf
+data/inputs/*
+data/processed/*
+data/outputs/*
+!data/inputs/.gitkeep
+!data/processed/.gitkeep
+!data/outputs/.gitkeep

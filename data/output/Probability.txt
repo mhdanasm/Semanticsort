@@ -1,0 +1,586 @@
+4. Let X~Unif[0,1], Y=X+1/X. Find P[Y<2], P[Y>3], P[Y=1], and a few others.
+--------------------------------------------------------------------------------
+1. How do you find mean of a random variable? Let X1,X2~Unif[0,1], and Y=max(X1,X2). Find the
+mean of Y.
+--------------------------------------------------------------------------------
+1. Consider a circle. I pick two chords uniformly at random. What is the probability that they intersect?
+Ans: 1/3. 
+--------------------------------------------------------------------------------
+6. Consider X~N(0,1). There are n people. I want to give each person a number (call them X1, X2, …,
+Xn) such that when I pick any real number according to X(w) and pick the person who has the least
+value of |X(w)-Xi|, it must be such that the person that I pick must have been picked uniformly. For
+example, if X~Unif[0,1], then the points are 1/(2n), 3/(2n), 5/(2n), …, (2n-1)/(2n). How do we pick
+these points when X is picked from a standard Gaussian distribution?
+--------------------------------------------------------------------------------
+2. Let X_0 and X_1 be iid random variables with mean \mu and variance \sigma^2. Consider
+X_{n+1}=a*X_{n}+(1-a)*X_{n-1}, with $a \in (0,1)$. Does this process converge? If so, what is the
+mean and variance of the random variable that we converged to?
+--------------------------------------------------------------------------------
+2. P(H) = p, we toss until we get a head. Find expected number of tails.
+--------------------------------------------------------------------------------
+2. transmission of uncoded binary bits over a binary symmetric channel with prob of correct
+transmission =p. A frame consists of n bits. After a CRC check, if all the bits in a frame are
+correct then, there is no error in the frame.
+a) Probability of error in the frame ?
+b) If we use some encoding that can correct upto 1 error in a frame, then what is the new
+probability of error?
+--------------------------------------------------------------------------------
+1. In a village, a family keeps getting children till they get a boy. What is the average number
+of children for a family. Ans: Geometric distribution: So Expected value is 1/p =2.
+--------------------------------------------------------------------------------
+3. What is the probability that birthday of at least two people is same in a party of N people.
+--------------------------------------------------------------------------------
+2. X,Y are iid. What is P(X<Y)? Ans: 0.5. Then they asked to prove.
+--------------------------------------------------------------------------------
+5. You have a sample of a random variable X. How do you transform that to a random
+variable Y. We know the cdf of both.
+--------------------------------------------------------------------------------
+4) There are 25 horses in a race track. What is the minimum number of races required to
+decide the fastest 3 candidates? only 5 horses can race at a time and you only know the
+relative finishing time of the horses in any given race.
+--------------------------------------------------------------------------------
+2). Given error probabilities in each transmission, how many number of re-transmissions are
+needed.
+--------------------------------------------------------------------------------
+4. Let there be 2 kids in a house. Prob. of girl= boy. Prob. of the child u pick is boy given at
+least 1 boy at home
+--------------------------------------------------------------------------------
+13. If there are N uniform random variables, what is the expected difference between max
+and second max of these RVs.
+--------------------------------------------------------------------------------
+19. Probability of 2 cords intersecting ..
+Hint: Draw a cord.. for another cord to intersect with this, the 2 points must be on either side
+of the cord .Probability a point is above a cord is arc length/ 2Pi R= R theta/ 2 pi R = theta/2
+pi and then take expectation with respect to theta assuming its uniform in 0 to pi..
+--------------------------------------------------------------------------------
+27. If bit 1 is mapped to (1+j) of probability 0.5 and 0 is mapped to (-1-j) , (-1+j), (+1-j) with
+each probability 1/6. what is the boundary decision ?
+--------------------------------------------------------------------------------
+28. Similarly if bit 1 is mapped to (1+j) of probability 0.5 and 0 is mapped to (-1-j) , (-
+1+j) with each probability 1/4. what is the boundary decision ?
+--------------------------------------------------------------------------------
+11. Bertand paradox.. derive the different probabilities..
+--------------------------------------------------------------------------------
+15. Let a circle be of radius r.,let 2 vechicles start from a point with velocities v and 3v...
+when do they meet for the first time.. they meet at the same starting point when 3v would
+have completed 3 rounds.. but they would have met before that also in 3v's 2nd round..
+when and where is that..
+--------------------------------------------------------------------------------
+1. If u get head in kth toss where prob. of head is k, what is the expected no. of tails..
+--------------------------------------------------------------------------------
+10.The interviewer made a diagram on the board and all/And other general questions about
+future plans and a simple question on Bayes rule in probability.
+--------------------------------------------------------------------------------
+15.Probability- cdf of max , min, sum of random variables.
+--------------------------------------------------------------------------------
+16.Some basic questions related to finding pdf and error probability
+--------------------------------------------------------------------------------
+2. p(head) = p, we toss will we get a head. Find expected number of tails.
+Ans: https://diego.assencio.com/?index=6c1cfa313064329046317358d2aa22c0
+--------------------------------------------------------------------------------
+4. QPSK symbols at [+1,+1], [-1,+1],[-1,-1],[1,-1], how to calculate the symbol error
+probability from the probability of error of BPSK.
+Wireless book
+--------------------------------------------------------------------------------
+15. transmission of uncoded binary bits over a binary symmetric channel with
+prob of correct transmission =p. A frame consists of n bits. After a CRC check, if
+all the bits in a frame are correct then, there is no error in the frame.
+a) Probability of error in the frame ?
+b) If we use some encoding that can correct upto 1 error in a frame, then what is
+the new probability of error?
+--------------------------------------------------------------------------------
+32. In a village, a family keeps getting children till they get a
+boy. What is the average number of children for a
+Family
+Ans: Geometric distribution: So Expected value is 1/p =2.
+--------------------------------------------------------------------------------
+34. What is the probability that birthday of atleast two people is same
+in a party of N people.
+--------------------------------------------------------------------------------
+37. X,Y are iid. what is
+P(X Ans: 0.5. Then they asked to prove.
+--------------------------------------------------------------------------------
+42. How to sample from a distribution if we know the CDF.
+Ans: Sample from Uniform and use F^-1.
+--------------------------------------------------------------------------------
+43. You have a sample of a random variable X. How do you transform that to a
+random variable Y. We know the cdf of both.
+--------------------------------------------------------------------------------
+55. there are 25 horses in a race track. What is the minimum number of races
+required to decide the fastest 3 candidates? only 5 horses
+can race at a time and you only know the relative finishing
+time of the horses in any given race.
+--------------------------------------------------------------------------------
+78). Given
+error probabilities in each transmission, how many number of
+retransmissions are needed.
+--------------------------------------------------------------------------------
+89. Let there be a random
+number generator of distribution Gaussian 0 mean, unit
+variance. What should be there in black box so that output has discrete uniform
+distribution over 1 to 5.
+Ans : find the value of [x1 x2 x3 x4 x5] in the cdf of gaussian that gives 1/5, 2/5,
+3/5, 4/5 and 1. If
+the number generated is between -infinity and x1, map it to
+1 and so
+on.
+--------------------------------------------------------------------------------
+92. let there be 2 kids in a house.prob. of girl=boy. prob.of
+the child u pick is boy given atleast 1 boy at home
+Conditional probability
+P(B|B)=P(B&B)/P(B)=(¼)/(1/2)=½.
+--------------------------------------------------------------------------------
+101. If there are N uniform random variables, what is the expected
+difference between max and second max of these RVs.
+--------------------------------------------------------------------------------
+107. probability of 2 cords intersecting ..
+hint:
+draw a cord.. for another cord to intersect with this, the
+2 points
+must be on either side of the cord .. probability a point is
+above a
+cord is arc length/ 2Pi R= R theta/ 2 pi R = theta/2 pi and
+then take
+expectation with respect to theta assuming its uniform in
+0 to pi..
+--------------------------------------------------------------------------------
+115. if bit 1 is mapped to (1+j) of probability 0.5 and 0 is
+mapped to (-1-j) , (-1+j), (+1-j) with each probability 1/6. what is
+the boundary decision ?
+--------------------------------------------------------------------------------
+116. similarly if bit 1 is mapped to (1+j) of probability 0.5
+and 0 is mapped to (-1-j) , (-1+j) with each probability 1/4. what is the
+boundary decision ?
+On Tue, Oct 24, 2017 at
+11:49 AM, Sreelakshmi P.M <sree15bangalore@gmail.com>
+wrote:
+Sincere appreciation for the effort Sudharsan. I
+am sure it will be very helpful to those planning to give
+the interview in the near future.
+Sreelakshmi P M
+Dept of Electrical Engineering
+IIT Madras
+On
+Tue, Oct 24, 2017 at 11:47 AM, Sudharsan Parthasarathy <pras.1989@gmail.com>
+wrote:
+--------------------------------------------------------------------------------
+130. bertand paradox.. derive the
+different probabilities..
+--------------------------------------------------------------------------------
+134. Let
+a circle be of radius r.. let 2 vechicles start from a point
+with velocities v and 3v... when do they meet for the first
+time.. they meet at the same starting point when 3v would
+have completed 3 rounds.. but they would have met before
+that also in 3v's 2nd round.. when and where is
+that..
+--------------------------------------------------------------------------------
+150. if u get head in kth toss where
+prob. of head is p, what is the expected no. of
+tails..
+--------------------------------------------------------------------------------
+3. What if the random variable is a CRV?
+--------------------------------------------------------------------------------
+8. Suppose there are 10 people in a room. What is the probability that more than two
+people have the same birthday?
+2nd Round:
+--------------------------------------------------------------------------------
+6. There are N ropes in a bag. In each step, two rope ends are picked at random, tied
+together and put back into a bag. The process is repeated until there are no free ends.
+What is the expected number of loops at the end of the process? Is the number of loops
+at the end a random number?
+--------------------------------------------------------------------------------
+2. p(head) = p, we toss will we get a head. Find expected number of tails.
+--------------------------------------------------------------------------------
+4. QPSK symbols at [+1,+1], [-1,+1],[-1,-1],[1,-1], how to calculate the symbol error probability from the
+probability of error of BPSK.
+--------------------------------------------------------------------------------
+2. transmission of uncoded binary bits over a binary symmetric channel with prob of correct
+transmission =p. A frame consists of n bits. After a CRC check, if all the bits in a frame are
+correct then, there is no error in the frame.
+a) Probability of error in the frame ?
+b) If we use some encoding that can correct upto 1 error in a frame, then what is the new
+probability of error?
+--------------------------------------------------------------------------------
+3. What is
+the probability that birthday of atleast two people is same
+in a party of N people.
+--------------------------------------------------------------------------------
+2. X,Y are iid. what is
+P(X<Y).
+Ans: 0.5. Then they asked to
+prove.
+--------------------------------------------------------------------------------
+5. You have a sample of a random
+variable X. How do you trasform that to a random variable Y.
+We know the cdf of both.
+--------------------------------------------------------------------------------
+2). Given
+error probabilities in each transmission, how many number of
+retransmissions are needed.
+--------------------------------------------------------------------------------
+9. Let x be
+0, plus or -1 with prob. 1/2, 1/4, 1/4.. how will the
+decision region be
+--------------------------------------------------------------------------------
+13. if
+there are N uniform random variables, what is the expected
+difference between max and second max of these
+RVs.
+--------------------------------------------------------------------------------
+27.
+if bit 1 is mapped to (1+j) of probability 0.5 and 0 is
+mapped to
+(-1-j) , (-1+j), (+1-j) with each probability 1/6. what is
+the boundary
+decision ?
+--------------------------------------------------------------------------------
+28.
+similarly if bit 1 is mapped to (1+j) of probability 0.5
+and 0 is mapped to (-1-j)
+, (-1+j) with each probability 1/4. what is the boundary
+decision ?
+On Tue, Oct 24, 2017 at
+11:49 AM, Sreelakshmi P.M <sree15bangalore@gmail.com>
+wrote:
+Sincere appreciation for the effort Sudharsan. I
+am sure it will be very helpful to those planning to give
+the interview in the near future.
+Sreelakshmi P M
+Dept of Electrical Engineering
+IIT Madras
+On
+Tue, Oct 24, 2017 at 11:47 AM, Sudharsan Parthasarathy <pras.1989@gmail.com>
+wrote:
+--------------------------------------------------------------------------------
+11. bertand paradox.. derive the
+different probabilities..
+--------------------------------------------------------------------------------
+15. Let
+a circle be of radius r.. let 2 vechicles start from a point
+with velocities v and 3v... when do they meet for the first
+time.. they meet at the same starting point when 3v would
+have completed 3 rounds.. but they would have met before
+that also in 3v's 2nd round.. when and where is
+that..
+--------------------------------------------------------------------------------
+1. if u get head in kth toss where
+prob. of head is k, what is the expected no. of
+tails..
+--------------------------------------------------------------------------------
+1. Let there be a random number generator of distribution Gaussian 0 mean, unit variance.
+What should be there in black box so that output has discrete uniform distribution over 1 to 5.
+Ans : find the value of [x1 x2 x3 x4 x5] in the cdf of gaussian that gives 1/5, 2/5, 3/5, 4/5 and
+--------------------------------------------------------------------------------
+9. Let x be 0, plus or -1 with prob. 1/2, 1/4, 1/4.. how will the decision region be
+--------------------------------------------------------------------------------
+13. if there are N uniform random variables, what is the expected difference between max
+and second max of these RVs.
+--------------------------------------------------------------------------------
+19. probability of 2 cords intersecting ..
+hint: draw a cord.. for another cord to intersect with this, the 2 points must be on either side
+of the cord .. probability a point is above a cord is arc length/ 2Pi R= R theta/ 2 pi R = theta/2
+pi and then take expectation with respect to theta assuming its uniform in 0 to pi..
+--------------------------------------------------------------------------------
+25. probability of error of qpsk from bpsk
+--------------------------------------------------------------------------------
+27. if bit 1 is mapped to (1+j) of probability 0.5 and 0 is mapped to (-1-j) , (-1+j), (+1-j) with
+each probability 1/6. what is the boundary decision?
+--------------------------------------------------------------------------------
+28. similarly if bit 1 is mapped to (1+j) of probability 0.5 and 0 is mapped to (-1-j) , (-
+1+j) with each probability 1/4. what is the boundary decision?
+--------------------------------------------------------------------------------
+11. bertand paradox.. derive the different probabilities..
+--------------------------------------------------------------------------------
+15. Let a circle be of radius r.. let 2 vechicles start from a point with velocities v and 3v...
+when do they meet for the first time.. they meet at the same starting point when 3v would
+have completed 3 rounds.. but they would have met before that also in 3v's 2nd round.. when
+and where is that..
+--------------------------------------------------------------------------------
+1. if u get head in kth toss where prob. of head is k, what is the expected no. of tails..
+--------------------------------------------------------------------------------
+12) There are some chocolates each with a ticket inside it (Total 5 different Tickets). What is the
+expected number of chocolates one needs to buy to collect all 5 tickets?
+--------------------------------------------------------------------------------
+12) There are some chocolates each with a ticket inside it (Total 5 different Tickets). What is the
+expected number of chocolates one needs to buy to collect all 5 tickets?
+--------------------------------------------------------------------------------
+2. P(H) = p, we toss until we get a head. Find expected number of tails.
+--------------------------------------------------------------------------------
+2. transmission of uncoded binary bits over a binary symmetric channel with prob of correct
+transmission =p. A frame consists of n bits. After a CRC check, if all the bits in a frame are
+correct then, there is no error in the frame.
+a) Probability of error in the frame ?
+b) If we use some encoding that can correct upto 1 error in a frame, then what is the new
+probability of error?
+--------------------------------------------------------------------------------
+1. In a village, a family keeps getting children till they get a boy. What is the average number
+of children for a family. Ans: Geometric distribution: So Expected value is 1/p =2.
+--------------------------------------------------------------------------------
+3. What is the probability that birthday of at least two people is same in a party of N people.
+--------------------------------------------------------------------------------
+2. X,Y are iid. What is P(X<Y)? Ans: 0.5. Then they asked to prove.
+--------------------------------------------------------------------------------
+5. You have a sample of a random variable X. How do you transform that to a random
+variable Y. We know the cdf of both.
+--------------------------------------------------------------------------------
+4) There are 25 horses in a race track. What is the minimum number of races required to
+decide the fastest 3 candidates? only 5 horses can race at a time and you only know the
+relative finishing time of the horses in any given race.
+--------------------------------------------------------------------------------
+2). Given error probabilities in each transmission, how many number of re-transmissions are
+needed.
+--------------------------------------------------------------------------------
+4. Let there be 2 kids in a house. Prob. of girl= boy. Prob. of the child u pick is boy given at
+least 1 boy at home
+--------------------------------------------------------------------------------
+13. If there are N uniform random variables, what is the expected difference between max
+and second max of these RVs.
+--------------------------------------------------------------------------------
+19. Probability of 2 cords intersecting ..
+Hint: Draw a cord.. for another cord to intersect with this, the 2 points must be on either side
+of the cord .Probability a point is above a cord is arc length/ 2Pi R= R theta/ 2 pi R = theta/2
+pi and then take expectation with respect to theta assuming its uniform in 0 to pi..
+--------------------------------------------------------------------------------
+27. If bit 1 is mapped to (1+j) of probability 0.5 and 0 is mapped to (-1-j) , (-1+j), (+1-j) with
+each probability 1/6. what is the boundary decision ?
+--------------------------------------------------------------------------------
+28. Similarly if bit 1 is mapped to (1+j) of probability 0.5 and 0 is mapped to (-1-j) , (-
+1+j) with each probability 1/4. what is the boundary decision ?
+--------------------------------------------------------------------------------
+11. Bertand paradox.. derive the different probabilities..
+--------------------------------------------------------------------------------
+15. Let a circle be of radius r.,let 2 vechicles start from a point with velocities v and 3v...
+when do they meet for the first time.. they meet at the same starting point when 3v would
+have completed 3 rounds.. but they would have met before that also in 3v's 2nd round..
+when and where is that..
+--------------------------------------------------------------------------------
+1. If u get head in kth toss where prob. of head is k, what is the expected no. of tails..
+--------------------------------------------------------------------------------
+10.The interviewer made a diagram on the board and all/And other general questions about
+future plans and a simple question on Bayes rule in probability.
+--------------------------------------------------------------------------------
+15.Probability- cdf of max , min, sum of random variables.
+--------------------------------------------------------------------------------
+16.Some basic questions related to finding pdf and error probability
+--------------------------------------------------------------------------------
+12) There are some chocolates each with a ticket inside it (Total 5 different Tickets). What is the
+expected number of chocolates one needs to buy to collect all 5 tickets?
+--------------------------------------------------------------------------------
+12) There are some chocolates each with a ticket inside it (Total 5 different Tickets). What is the
+expected number of chocolates one needs to buy to collect all 5 tickets?
+alcemm
+ind aplinq nate
+30 bH2
+2
+i t i uptampled
+Congidle Sanal )
+Samp
+am One
+Io
+an)
+, uwqet
+b
+oi
+tJouo you
+he
+tn
+deuoda
+-Jals
+k
+onm n
+() n
+otctor
+intesp
+(idual)
+Sinc
+44int Use
+Ple) = oT, Ple) = 01 inel t
+pla)= 05,
+Yange poD6ab7LTies
+oap endlunt
+hee a indapero thay
+ma(,)
+p3olbabity
+--------------------------------------------------------------------------------
+Q4. Question of Probability. Given a Poisson distribution for a server which
+5
+accepts request with λ = /𝑠. The server has a limit to take only 120
+3
+requests/min (If more than 120 server will crash). What is the probability that
+server will crash?
+ROUND-2
+--------------------------------------------------------------------------------
+Q2. We have 2 coins C1 and C2 where the probability of getting heads in C1 is
+p and in C2 is q. Both the coins are independent of each other. In a trial we are
+tossing the two coins together and we continue doing the trial until we get heads
+in any of the coin. Find the probability of the above experiment at the nth trial.
+--------------------------------------------------------------------------------
+2. p(head) = p, we toss will we get a head. Find expected number of tails.
+--------------------------------------------------------------------------------
+4. QPSK symbols at [+1,+1], [-1,+1],[-1,-1],[1,-1], how to calculate the symbol error probability from
+the probability of error of BPSK.
+--------------------------------------------------------------------------------
+2. transmission of uncoded binary bits over a binary symmetric channel with prob of correct
+transmission =p. A frame consists of n bits. After a CRC check, if all the bits in a frame are
+correct then, there is no error in the frame.
+a) Probability of error in the frame ?
+b) If we use some encoding that can correct upto 1 error in a frame, then what is the new
+probability of error?
+--------------------------------------------------------------------------------
+3. What is
+the probability that birthday of atleast two people is same
+in a party of N people.
+--------------------------------------------------------------------------------
+2. X,Y are iid. what is
+P(X<Y).
+Ans: 0.5. Then they asked to
+prove.
+--------------------------------------------------------------------------------
+5. You have a sample of a random
+variable X. How do you trasform that to a random variable Y.
+We know the cdf of both.
+--------------------------------------------------------------------------------
+2). Given
+error probabilities in each transmission, how many number of
+retransmissions are needed.
+--------------------------------------------------------------------------------
+9. Let x be
+0, plus or -1 with prob. 1/2, 1/4, 1/4.. how will the
+decision region be
+--------------------------------------------------------------------------------
+13. if
+there are N uniform random variables, what is the expected
+difference between max and second max of these
+RVs.
+--------------------------------------------------------------------------------
+19. probability of 2 cords
+intersecting ..
+hint:
+draw a cord.. for another cord to intersect with this, the
+2 points
+must be on either side of the cord .. probability a point is
+above a
+cord is arc length/ 2Pi R= R theta/ 2 pi R = theta/2 pi and
+then take
+expectation with respect to theta assuming its uniform in
+0 to pi..
+--------------------------------------------------------------------------------
+27.
+if bit 1 is mapped to (1+j) of probability 0.5 and 0 is
+mapped to
+(-1-j) , (-1+j), (+1-j) with each probability 1/6. what is
+the boundary
+decision ?
+--------------------------------------------------------------------------------
+28.
+similarly if bit 1 is mapped to (1+j) of probability 0.5
+and 0 is mapped to (-1-j)
+, (-1+j) with each probability 1/4. what is the boundary
+decision ?
+On Tue, Oct 24, 2017 at
+11:49 AM, Sreelakshmi P.M <sree15bangalore@gmail.com>
+wrote:
+Sincere appreciation for the effort Sudharsan. I
+am sure it will be very helpful to those planning to give
+the interview in the near future.
+Sreelakshmi P M
+Dept of Electrical Engineering
+IIT Madras
+On
+Tue, Oct 24, 2017 at 11:47 AM, Sudharsan Parthasarathy <pras.1989@gmail.com>
+wrote:
+--------------------------------------------------------------------------------
+11. bertand paradox.. derive the
+different probabilities..
+--------------------------------------------------------------------------------
+15. Let
+a circle be of radius r.. let 2 vechicles start from a point
+with velocities v and 3v... when do they meet for the first
+time.. they meet at the same starting point when 3v would
+have completed 3 rounds.. but they would have met before
+that also in 3v's 2nd round.. when and where is
+that..
+--------------------------------------------------------------------------------
+1. if u get head in kth toss where
+prob. of head is k, what is the expected no. of
+tails..
+--------------------------------------------------------------------------------
+2. p(head) = p, we toss will we get a head. Find expected number of tails.
+--------------------------------------------------------------------------------
+4. QPSK symbols at [+1,+1], [-1,+1],[-1,-1],[1,-1], how to calculate the symbol error probability from the
+probability of error of BPSK.
+--------------------------------------------------------------------------------
+2. transmission of uncoded binary bits over a binary symmetric channel with prob of correct
+transmission =p. A frame consists of n bits. After a CRC check, if all the bits in a frame are
+correct then, there is no error in the frame.
+a) Probability of error in the frame ?
+b) If we use some encoding that can correct upto 1 error in a frame, then what is the new
+probability of error?
+--------------------------------------------------------------------------------
+3. What is
+the probability that birthday of atleast two people is same
+in a party of N people.
+--------------------------------------------------------------------------------
+2. X,Y are iid. what is
+P(X<Y).
+Ans: 0.5. Then they asked to
+prove.
+--------------------------------------------------------------------------------
+5. You have a sample of a random
+variable X. How do you trasform that to a random variable Y.
+We know the cdf of both.
+--------------------------------------------------------------------------------
+2). Given
+error probabilities in each transmission, how many number of
+retransmissions are needed.
+--------------------------------------------------------------------------------
+9. Let x be
+0, plus or -1 with prob. 1/2, 1/4, 1/4.. how will the
+decision region be
+--------------------------------------------------------------------------------
+13. if
+there are N uniform random variables, what is the expected
+difference between max and second max of these
+RVs.
+--------------------------------------------------------------------------------
+27.
+if bit 1 is mapped to (1+j) of probability 0.5 and 0 is
+mapped to
+(-1-j) , (-1+j), (+1-j) with each probability 1/6. what is
+the boundary
+decision ?
+--------------------------------------------------------------------------------
+28.
+similarly if bit 1 is mapped to (1+j) of probability 0.5
+and 0 is mapped to (-1-j)
+, (-1+j) with each probability 1/4. what is the boundary
+decision ?
+On Tue, Oct 24, 2017 at
+11:49 AM, Sreelakshmi P.M <sree15bangalore@gmail.com>
+wrote:
+Sincere appreciation for the effort Sudharsan. I
+am sure it will be very helpful to those planning to give
+the interview in the near future.
+Sreelakshmi P M
+Dept of Electrical Engineering
+IIT Madras
+On
+Tue, Oct 24, 2017 at 11:47 AM, Sudharsan Parthasarathy <pras.1989@gmail.com>
+wrote:
+--------------------------------------------------------------------------------
+11. bertand paradox.. derive the
+different probabilities..
+--------------------------------------------------------------------------------
+15. Let
+a circle be of radius r.. let 2 vechicles start from a point
+with velocities v and 3v... when do they meet for the first
+time.. they meet at the same starting point when 3v would
+have completed 3 rounds.. but they would have met before
+that also in 3v's 2nd round.. when and where is
+that..
+--------------------------------------------------------------------------------
+1. if u get head in kth toss where
+prob. of head is k, what is the expected no. of
+tails..
+--------------------------------------------------------------------------------

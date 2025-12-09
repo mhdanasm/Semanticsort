@@ -1,0 +1,63 @@
+3. Puzzle: What is the minimum number of games to decide the best player among n players?
+Ans: (n-1) games. In a game, at most one player can be eliminated.
+
+2. Good. Now how fast can you find the greatest number alone?
+
+
+3. How do you find the 'k'th greatest number alone?
+
+--------------------------------------------------------------------------------
+4. I will give a simpler problem. Say there are 25 horses, and you have a race course with five lanes. I
+need to find the first 3 fastest horses. How many races do you need to conduct?
+
+--------------------------------------------------------------------------------
+4. Puzzle: We have a square-shaped object, and a square shaped hole in the object. The square hole is
+completely within the object, and could be oriented anyhow. You are allowed to draw a line. How do
+you draw the line in such a way that the object (with the hole) is cut exactly into two halves?
+--------------------------------------------------------------------------------
+
+5. Some aptitude question..
+--------------------------------------------------------------------------------
+24. What is ARQ?
+--------------------------------------------------------------------------------
+160)Your project.
+On Mon, Sep 11, 2017 at
+10:51 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+arjuns interview
+questions
+--------------------------------------------------------------------------------
+179) some aptitude question..
+--------------------------------------------------------------------------------
+5. Tell me some of the initiatives that you’ve taken in your life.
+--------------------------------------------------------------------------------
+1. Tell me about yourself.
+--------------------------------------------------------------------------------
+3. He asked me to derive the capacity of the above system.
+--------------------------------------------------------------------------------
+1. Tell us about yourself.
+--------------------------------------------------------------------------------
+4. Do you have any questions for me.
+--------------------------------------------------------------------------------
+4.
+let there be 2 kids in a house.prob. of girl=boy. prob.of
+the child u pick is boy given atleast 1 boy at home
+'
+--------------------------------------------------------------------------------
+4. let there be 2 kids in a house.prob. of girl=boy. prob.of the child u pick is boy given atleast
+1 boy at home
+'
+--------------------------------------------------------------------------------
+5. Some aptitude question..
+--------------------------------------------------------------------------------
+Q1. Standard Geeks for Geeks Puzzle (81 Horses Puzzle).
+--------------------------------------------------------------------------------
+4.
+let there be 2 kids in a house.prob. of girl=boy. prob.of
+the child u pick is boy given atleast 1 boy at home
+'
+--------------------------------------------------------------------------------
+4.
+let there be 2 kids in a house.prob. of girl=boy. prob.of
+the child u pick is boy given atleast 1 boy at home
+'
+--------------------------------------------------------------------------------

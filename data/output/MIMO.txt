@@ -1,0 +1,258 @@
+4. In MIMO, if there is one transmitter, and two receivers with the corresponding channel
+variances being \sigma_1 and \sigma_2, how do you combine them optimally? Can you
+derive the best weights for combining?
+TI phone interview questions :
+--------------------------------------------------------------------------------
+5. Why MIMO instead of SIMO?
+Ans: As I can play with both diversity and spatial multiplexing diversity gain is (m-r)(n-r)
+where r is spatial mux no. and related to thesis...
+Qualcomm
+--------------------------------------------------------------------------------
+3. What is the Diversity order if u use MMSE or ML in MIMO
+--------------------------------------------------------------------------------
+8.What is the assumption of RLS algorithm MIMO Systems-explain the benefits of 2Tx/1RX
+vs 1Tx/2Rx
+--------------------------------------------------------------------------------
+13.MIMO Interpolation
+--------------------------------------------------------------------------------
+6. What is difference between MIMO and diversity? How many ways can diversity be
+achieved?
+In MIMO, different symbols are sent on different antennas, whereas for tx diversity same
+symbol is sent on different antennas. MIMO is achieved through multiple antennas at Tx
+and Rx, whereas diversity can be achieved through multiple antennas(antenna
+diversity), repitition code(time diversity), and frequency diversity(in OFDM,CDMA),
+--------------------------------------------------------------------------------
+29. Which is preferable SIMO or MISO?
+In MISO feedback will be required from rx to tx for the purpose of precoding. Thus SIMO
+is simpler and offers same diversity order as MISO without feedback.
+--------------------------------------------------------------------------------
+51. In MIMO, if there is one transmitter, and two recivers with the
+corresponding channel variances being \sigma_1 and
+\sigma_2, how do you combine them optimally? Can you
+derive the best weights for combining?
+Do whitening operation first, i.e divide both received signals with their respective
+noise variance first and then do the MRC
+On Sun, Dec 3, 2017 at 3:05
+AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+Ti
+phone interview questions -arijit :
+--------------------------------------------------------------------------------
+76. Why MIMO instead of SIMO
+ans: as i
+can play with both diversity and spatial
+multiplexing..
+diversity
+gain is (m-r)(n-r) where r is spatial mux no.
+and related to
+thesis...
+On Thu, Nov 2, 2017 at 5:45
+PM, Sreejith K <ee12d032@ee.iitm.ac.in> wrote:
+HI
+all,
+Below are some
+of the questions my interviewers in Qualcom asked.
+--------------------------------------------------------------------------------
+91. what is the diversity order if u use MMSE or ML in MIMO
+Wireless notes
+--------------------------------------------------------------------------------
+146. capacity of parallel Gaussian channels
+--------------------------------------------------------------------------------
+148. MIMO Systems-
+explain the benefits of 2Tx/1RX vs 1Tx/2Rx
+We should prefer to have 2 receive antennas, because if there is
+fading at one antenna, other antenna can give us good signal, which
+is receive diversity. In case of tx diversity, we have no control on the
+way signal comes at us , it will come as (h1+h2)x, but when we have
+2 receiver, we can use MRC and optimize our received signal.
+--------------------------------------------------------------------------------
+3. He then went into asking questions related to MIMO as I had written projects on MIMO.
+MISO case 1x2 what is the optimal way to combine at output?
+--------------------------------------------------------------------------------
+2. What is the limit of spatial multiplexing given a channel matrix H (rxt). (rank of Matrix).
+--------------------------------------------------------------------------------
+4. How will you tradeoff between diversity and spatial multiplexing?
+--------------------------------------------------------------------------------
+1. Capacity of MImO channel.
+--------------------------------------------------------------------------------
+3. 1x4 Mimo system. Strategy for detection.
+--------------------------------------------------------------------------------
+1. N*1 antenna system. all the channels are iid in space but correlated in time . Your CSIT is
+delayed. Rate goes to zero as CSIT delay is infinite. If you have correlation in space, does your
+rate vs delay curve become better or worse?
+Ans: it can become good. Eg: assume all antennas have correlation 1 in space and some
+correlation in time. Then your beam forming vector is same across time and space [1 1].
+https://mail.google.com/mail/u/0?ik=668d187836&view=pt&search=all&permmsgid=msg-f%3A1604492188053487035&dsqt=1&simpl=msg-f%3… 3/22
+11/18/2018 IIT Madras Electrical Engineering Mail - Fwd: qualcomm campus test questions
+--------------------------------------------------------------------------------
+4. In
+MIMO, if there is one transmitter, and two recivers with the
+corresponding channel variances being \sigma_1 and
+\sigma_2, how do you combine them optimally? Can you
+derive the best weights for combining?
+HR:
+Will you
+relocate to pune?
+On Sun, Dec 3, 2017 at 3:05
+AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+hi,
+can people who attended campus
+interviews update questions in this thread before u
+forget... below are questions from last 2 days and recent
+past...
+Ti
+phone interview questions -arijit :
+--------------------------------------------------------------------------------
+5. why
+MIMO instead of SIMO
+ans: as i
+can play with both diversity and spatial
+multiplexing..
+diversity
+gain is (m-r)(n-r) where r is spatial mux no.
+and related to
+thesis...
+On Thu, Nov 2, 2017 at 5:45
+PM, Sreejith K <ee12d032@ee.iitm.ac.in> wrote:
+HI
+all,
+Below are some
+of the questions my interviewers in Qualcom asked.
+--------------------------------------------------------------------------------
+3. what is the diversity order if u use
+MMSE or ML in MIMO
+--------------------------------------------------------------------------------
+20. mrc if noise
+variances are different....
+soln:
+weights are channel gain/ sqrt(noise
+variance)..
+On Tue, Oct 24, 2017 at
+1:00 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+hyd qualcomm
+questions : to the extent i remember:
+--------------------------------------------------------------------------------
+3. what is the diversity order if u use MMSE or ML in MIMO
+--------------------------------------------------------------------------------
+4. In MIMO, if there is one transmitter, and two receivers with the corresponding channel
+variances being \sigma_1 and \sigma_2, how do you combine them optimally? Can you
+derive the best weights for combining?
+TI phone interview questions :
+--------------------------------------------------------------------------------
+5. Why MIMO instead of SIMO?
+Ans: As I can play with both diversity and spatial multiplexing diversity gain is (m-r)(n-r)
+where r is spatial mux no. and related to thesis...
+Qualcomm
+--------------------------------------------------------------------------------
+3. What is the Diversity order if u use MMSE or ML in MIMO
+--------------------------------------------------------------------------------
+8.What is the assumption of RLS algorithm MIMO Systems-explain the benefits of 2Tx/1RX
+vs 1Tx/2Rx
+--------------------------------------------------------------------------------
+13.MIMO Interpolation
+--------------------------------------------------------------------------------
+4. In
+MIMO, if there is one transmitter, and two recivers with the
+corresponding channel variances being \sigma_1 and
+\sigma_2, how do you combine them optimally? Can you
+derive the best weights for combining?
+HR:
+Will you
+relocate to pune?
+On Sun, Dec 3, 2017 at 3:05
+AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+hi,
+can people who attended campus
+interviews update questions in this thread before u
+forget... below are questions from last 2 days and recent
+past...
+Ti
+phone interview questions -arijit :
+--------------------------------------------------------------------------------
+5. why
+MIMO instead of SIMO
+ans: as i
+can play with both diversity and spatial
+multiplexing..
+diversity
+gain is (m-r)(n-r) where r is spatial mux no.
+and related to
+thesis...
+On Thu, Nov 2, 2017 at 5:45
+PM, Sreejith K <ee12d032@ee.iitm.ac.in> wrote:
+HI
+all,
+Below are some
+of the questions my interviewers in Qualcom asked.
+--------------------------------------------------------------------------------
+3. what is the diversity order if u use
+MMSE or ML in MIMO
+--------------------------------------------------------------------------------
+20. mrc if noise
+variances are different....
+soln:
+weights are channel gain/ sqrt(noise
+variance)..
+On Tue, Oct 24, 2017 at
+1:00 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+hyd qualcomm
+questions : to the extent i remember:
+--------------------------------------------------------------------------------
+1. Capacity of MImO channel.
+--------------------------------------------------------------------------------
+3. 1x4 Mimo system. Strategy for detection.
+--------------------------------------------------------------------------------
+1. N*1 antenna system. all the channels are iid in space but correlated in time . Your CSIT is
+delayed. Rate goes to zero as CSIT delay is infinite. If you have correlation in space, does your
+rate vs delay curve become better or worse?
+Ans: it can become good. Eg: assume all antennas have correlation 1 in space and some
+correlation in time. Then your beam forming vector is same across time and space [1 1].
+https://mail.google.com/mail/u/0?ik=668d187836&view=pt&search=all&permmsgid=msg-f%3A1604492188053487035&dsqt=1&simpl=msg-f%3… 3/22
+11/18/2018 IIT Madras Electrical Engineering Mail - Fwd: qualcomm campus test questions
+--------------------------------------------------------------------------------
+4. In
+MIMO, if there is one transmitter, and two recivers with the
+corresponding channel variances being \sigma_1 and
+\sigma_2, how do you combine them optimally? Can you
+derive the best weights for combining?
+HR:
+Will you
+relocate to pune?
+On Sun, Dec 3, 2017 at 3:05
+AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+hi,
+can people who attended campus
+interviews update questions in this thread before u
+forget... below are questions from last 2 days and recent
+past...
+Ti
+phone interview questions -arijit :
+--------------------------------------------------------------------------------
+5. why
+MIMO instead of SIMO
+ans: as i
+can play with both diversity and spatial
+multiplexing..
+diversity
+gain is (m-r)(n-r) where r is spatial mux no.
+and related to
+thesis...
+On Thu, Nov 2, 2017 at 5:45
+PM, Sreejith K <ee12d032@ee.iitm.ac.in> wrote:
+HI
+all,
+Below are some
+of the questions my interviewers in Qualcom asked.
+--------------------------------------------------------------------------------
+3. what is the diversity order if u use
+MMSE or ML in MIMO
+--------------------------------------------------------------------------------
+20. mrc if noise
+variances are different....
+soln:
+weights are channel gain/ sqrt(noise
+variance)..
+On Tue, Oct 24, 2017 at
+1:00 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+hyd qualcomm
+questions : to the extent i remember:
+--------------------------------------------------------------------------------

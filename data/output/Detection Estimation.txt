@@ -1,0 +1,343 @@
+1. Assume that we send a Gaussian signal (x \in \mathbb{R}) over a fading channel. We obtain a faded
+signal with AWGN noise (of zero mean) at the receiver. Assume that the fading coefficient is known.
+How do you estimate x? Use any estimator you wish.
+
+--------------------------------------------------------------------------------
+2. Let us now consider two receivers. You have $y_1=h_1x+n_1$ and $y_2=h_2x+n_2$. Assume
+$h_1$ and $h_2$ are known. How do you estimate x?
+
+--------------------------------------------------------------------------------
+5. Consider a 2-receiver SIMO setting. I transmit a Gaussian random variable x. Assume a fading
+channel (with h values known at the receiver), and AWGN noise of zero mean added at the receiver.
+How do we estimate x?
+
+--------------------------------------------------------------------------------
+3. a) BPSK signal x = +-1, with equal probability, y = x + n,
+n ~ Uniform(-2,2). Find the optimal detector and Pe.
+b) What will be the Pe when the threshold is 0.5 instead of 0 (ans of
+previous 3.a)?
+c) Find the optimal detector when we have complex normal noise with
+individual variance as 1/2.
+d) Instead of +-1, now we have symbols at [1/sqrt(2), 1j*1/sqrt(2)] and
+[-1/sqrt(2),-1/sqrt(2)] and complex normal noise as previous. Find the
+optimal detector. What will be the Pe ?
+e) If we rotate y clockwise by 45 degrees, will the effect of noise be same ?
+--------------------------------------------------------------------------------
+1. Communication system with 1 antenna at the Tx and 2 antennas at the Rx. Channel gain
+is h1 for one channel and h2 for another channel.
+Channel gains h1 and h2 are known.
+y1=h1 x + n1
+y2=h2 x + n2 ; n1 , n2 ~ N(0, sigma^2)
+a) What is the best estimate of x ? (equal noise variance case)
+b) If the noise variance is not equal, then what is the best estimate of x ? How will you
+combine the two observations?
+c) If noise in the channel is coloured, then optimal estimator of x?
+d) If n1 and n2 are perfectly correlated, then what is the estimator of x ?
+--------------------------------------------------------------------------------
+3. Rate is 1but per channel use. For transmission, the bit 0 is mapped to x=0 and the bit 1 is
+mapped to x=1 and x=-1 , each with probability half. What is the optimal detector?
+--------------------------------------------------------------------------------
+7. y1 = ax1 + bx2 +n1
+y2 = bx2+ n2
+How do u detect ? Ans: joint detection
+--------------------------------------------------------------------------------
+21. y1=x h1+n1,
+y2=n2 where n1 and n2 are correlated .What is the optimal detector?
+--------------------------------------------------------------------------------
+24. y1= h11x1 + h12 x2 +n1
+y2= h21x1 + h22 x2+n2 n1 and n2 are correlated, find the optimal detection?
+--------------------------------------------------------------------------------
+2. y = x + n. If x is BPSK +1, -1 if noise is gaussian (0,1) what is the ML decision region ?
+What is the probability of error?
+--------------------------------------------------------------------------------
+5.Maximum Likelihood sequence detection
+--------------------------------------------------------------------------------
+5. Channel estimation
+--------------------------------------------------------------------------------
+17.Estimation: deriving likelihood ratio for different cases where variance is different or H is a
+vector or H and X are matrices. Like all combinations and which decision rule is used in each
+case. Also error properties like error variance in each case
+--------------------------------------------------------------------------------
+3. a) BPSK signal x = +-1, with equal probability, y = x+n, n~Uniform(-2,2). Find the
+optimal detector and Pe.
+b) What will be the Pe when the threshold is 0.5 instead of 0 (ans of previous 3.a)?
+c)Find the optimal detector when we have complex normal noise with individual
+variance as 1/2.
+d) Instead of +-1, now we have symbols at [1/sqrt(2),1/sqrt(2)] and [-1/sqrt(2),-
+1/sqrt(2)] and complex normal noise as previous. Find the optimal detector. What
+will be the Pe ?
+e) If we rotate y clockwise by 45 degrees, will the effect of noise be same ?
+--------------------------------------------------------------------------------
+14. Communication system with 1 antenna at the Tx and 2 antennas at the Rx.
+Channel gain is h1 for one channel and h2 for another channel. Channel gains h1
+and h2 are known.
+y1=h1 x + n1
+y2=h2 x + n2
+n1 , n2 ~ N(0, sigma^2)
+a) What is the best estimate of x ? (equal noise variance case)
+First combine using MRC then decode.
+b) If the noise variance is not equal, then what is the best estimate of x ? How
+will you combine the two observations?
+TBD
+c) If noise in the channel is coloured, then optimal estimator of x?
+Whitening matrix should be multiplied before MRC.
+https://www.projectrhea.org/rhea/images/1/15/Slecture_ECE662_Whitening_a
+nd_Coloring_Transforms_S14_MH.pdf
+d) If n1 and n2 are perfectly correlated, then what is the estimator of x ?
+--------------------------------------------------------------------------------
+16. Rate is 1 bit per channel use. For transmission, the bit 0 is mapped to x=0 and
+the bit 1 is mapped to x=1 and x=-1 , each with probability half.
+What is the optimal detector?
+--------------------------------------------------------------------------------
+95. y1= a x1 + bx2 +n1
+y2= bx2+ n2..
+how do u detect
+?
+ans: joint detection
+..
+--------------------------------------------------------------------------------
+109. y1=x h1+n1, y2=n2 where n1 and n2 are correlated .. what is the optimal
+Detector..
+--------------------------------------------------------------------------------
+112.
+y1=h11 x1 + h12 x2 +n1
+y2=h21 x1 + h22 x2+n2
+n1 and
+n2 are correlated, find the optimal
+Detection..
+--------------------------------------------------------------------------------
+172. channel estimation
+--------------------------------------------------------------------------------
+1) H1: y=n
+H2:y=x+n where x is bern(.5) with values +1 or -1. Design a suboptimal detector.
+Ans:energy detector which estimate the variance.
+--------------------------------------------------------------------------------
+3. a) BPSK signal x = +-1, with equal probability, y = x+n, n~Uniform(-2,2). Find the optimal detector and Pe.
+b) What will be the Pe when the threshold is 0.5 instead of 0 (ans of previous 3.a)?
+c)Find the optimal detector when we have complex normal noise with individual variance as 1/2.
+d) Instead of +-1, now we have symbols at [1/sqrt(2),1/sqrt(2)] and [-1/sqrt(2),-1/sqrt(2)] and complex
+normal noise as previous. Find the optimal detector. What will be the Pe ?
+e) If we rotate y clockwise by 45 degrees, will the effect of noise be same ?
+--------------------------------------------------------------------------------
+1. Communication system with 1 antenna at the Tx and 2 antennas at the Rx. Channel gain is h1
+for one channel and h2 for another channel. Channel gains h1 and h2 are known.
+y1=h1 x + n1
+y2=h2 x + n2
+n1 , n2 ~ N(0, sigma^2)
+a) What is the best estimate of x ? (equal noise variance case)
+b) If the noise variance is not equal, then what is the best estimate of x ? How will you combine
+the two observations?
+c) If noise in the channel is coloured, then optimal estimator of x?
+d) If n1 and n2 are perfectly correlated, then what is the estimator of x ?
+--------------------------------------------------------------------------------
+3. Rate is 1but per channel use.
+For transmission, the bit 0 is mapped to x=0 and the bit 1 is mapped to x=1 and x=-1 , each with
+probability half.
+What is the optimal detector?
+--------------------------------------------------------------------------------
+7. y1= a x1 +
+bx2 +n1
+y2= bx2+
+n2..
+how do u detect
+?
+ans: joint detection
+..
+--------------------------------------------------------------------------------
+21. y1=x h1+n1,
+y2=n2 where n1 and n2 are correlated .. what is the optimal
+detector..
+--------------------------------------------------------------------------------
+24.
+y1=h11 x1 + h12 x2 +n1
+y2=h21 x1 + h22 x2+n2
+n1 and
+n2 are correlated, find the optimal
+detection..
+--------------------------------------------------------------------------------
+2. y=x+n. If x
+is BPSK +1, -1 if noise is gaussian (0,1) what is the ML
+decision region ? what is the probability of
+error.
+--------------------------------------------------------------------------------
+5. channel estimation
+--------------------------------------------------------------------------------
+7. y1= a x1 + bx2 +n1
+y2= bx2+ n2..
+how do u detect ?
+ans: joint detection ..
+--------------------------------------------------------------------------------
+21. y1=x h1+n1, y2=n2 where n1 and n2 are correlated .. what is the optimal detector..
+--------------------------------------------------------------------------------
+24. y1=h11 x1 + h12 x2 +n1
+y2=h21 x1 + h22 x2+n2
+n1 and n2 are correlated, find the optimal detection.
+--------------------------------------------------------------------------------
+2. y=x+n. If x is BPSK +1, -1 if noise is gaussian (0,1) what is the ML decision region ? what
+is the probability of error.
+--------------------------------------------------------------------------------
+5. channel estimation
+--------------------------------------------------------------------------------
+1) 𝑦 = ℎ+𝑛 where n follows Gaussian with mean zero and variance 𝝈𝟐. What is the ML Estimate
+of ℎ?
+--------------------------------------------------------------------------------
+1) 𝑦 = ℎ+𝑛 where n follows Gaussian with mean zero and variance 𝝈𝟐. What is the ML Estimate
+of ℎ?
+--------------------------------------------------------------------------------
+3. a) BPSK signal x = +-1, with equal probability, y = x + n,
+n ~ Uniform(-2,2). Find the optimal detector and Pe.
+b) What will be the Pe when the threshold is 0.5 instead of 0 (ans of
+previous 3.a)?
+c) Find the optimal detector when we have complex normal noise with
+individual variance as 1/2.
+d) Instead of +-1, now we have symbols at [1/sqrt(2), 1j*1/sqrt(2)] and
+[-1/sqrt(2),-1/sqrt(2)] and complex normal noise as previous. Find the
+optimal detector. What will be the Pe ?
+e) If we rotate y clockwise by 45 degrees, will the effect of noise be same ?
+--------------------------------------------------------------------------------
+1. Communication system with 1 antenna at the Tx and 2 antennas at the Rx. Channel gain
+is h1 for one channel and h2 for another channel.
+Channel gains h1 and h2 are known.
+y1=h1 x + n1
+y2=h2 x + n2 ; n1 , n2 ~ N(0, sigma^2)
+a) What is the best estimate of x ? (equal noise variance case)
+b) If the noise variance is not equal, then what is the best estimate of x ? How will you
+combine the two observations?
+c) If noise in the channel is coloured, then optimal estimator of x?
+d) If n1 and n2 are perfectly correlated, then what is the estimator of x ?
+--------------------------------------------------------------------------------
+3. Rate is 1but per channel use. For transmission, the bit 0 is mapped to x=0 and the bit 1 is
+mapped to x=1 and x=-1 , each with probability half. What is the optimal detector?
+--------------------------------------------------------------------------------
+7. y1 = ax1 + bx2 +n1
+y2 = bx2+ n2
+How do u detect ? Ans: joint detection
+--------------------------------------------------------------------------------
+21. y1=x h1+n1,
+y2=n2 where n1 and n2 are correlated .What is the optimal detector?
+--------------------------------------------------------------------------------
+24. y1= h11x1 + h12 x2 +n1
+y2= h21x1 + h22 x2+n2 n1 and n2 are correlated, find the optimal detection?
+--------------------------------------------------------------------------------
+2. y = x + n. If x is BPSK +1, -1 if noise is gaussian (0,1) what is the ML decision region ?
+What is the probability of error?
+--------------------------------------------------------------------------------
+5.Maximum Likelihood sequence detection
+--------------------------------------------------------------------------------
+5. Channel estimation
+--------------------------------------------------------------------------------
+17.Estimation: deriving likelihood ratio for different cases where variance is different or H is a
+vector or H and X are matrices. Like all combinations and which decision rule is used in each
+case. Also error properties like error variance in each case
+--------------------------------------------------------------------------------
+1) 𝑦 = ℎ+𝑛 where n follows Gaussian with mean zero and variance 𝝈𝟐. What is the ML Estimate
+of ℎ?
+--------------------------------------------------------------------------------
+1) 𝑦 = ℎ+𝑛 where n follows Gaussian with mean zero and variance 𝝈𝟐. What is the ML Estimate
+of ℎ?
+--------------------------------------------------------------------------------
+3. a) BPSK signal x = +-1, with equal probability, y = x+n, n~Uniform(-2,2). Find the optimal detector
+and Pe.
+b) What will be the Pe when the threshold is 0.5 instead of 0 (ans of previous 3.a)?
+c)Find the optimal detector when we have complex normal noise with individual variance as 1/2.
+d) Instead of +-1, now we have symbols at [1/sqrt(2),1/sqrt(2)] and [-1/sqrt(2),-1/sqrt(2)] and
+complex normal noise as previous. Find the optimal detector. What will be the Pe ?
+e) If we rotate y clockwise by 45 degrees, will the effect of noise be same ?
+--------------------------------------------------------------------------------
+1. Communication system with 1 antenna at the Tx and 2 antennas at the Rx. Channel gain is
+h1 for one channel and h2 for another channel. Channel gains h1 and h2 are known.
+y1=h1 x + n1
+y2=h2 x + n2
+n1 , n2 ~ N(0, sigma^2)
+a) What is the best estimate of x ? (equal noise variance case)
+b) If the noise variance is not equal, then what is the best estimate of x ? How will you
+combine the two observations?
+c) If noise in the channel is coloured, then optimal estimator of x?
+d) If n1 and n2 are perfectly correlated, then what is the estimator of x ?
+--------------------------------------------------------------------------------
+3. Rate is 1but per channel use.
+For transmission, the bit 0 is mapped to x=0 and the bit 1 is mapped to x=1 and x=-1 , each
+with probability half.
+What is the optimal detector?
+--------------------------------------------------------------------------------
+7. y1= a x1 +
+bx2 +n1
+y2= bx2+
+n2..
+how do u detect
+?
+ans: joint detection
+..
+--------------------------------------------------------------------------------
+21. y1=x h1+n1,
+y2=n2 where n1 and n2 are correlated .. what is the optimal
+detector..
+--------------------------------------------------------------------------------
+24.
+y1=h11 x1 + h12 x2 +n1
+y2=h21 x1 + h22 x2+n2
+n1 and
+n2 are correlated, find the optimal
+detection..
+--------------------------------------------------------------------------------
+2. y=x+n. If x
+is BPSK +1, -1 if noise is gaussian (0,1) what is the ML
+decision region ? what is the probability of
+error.
+--------------------------------------------------------------------------------
+5. channel estimation
+--------------------------------------------------------------------------------
+1) H1: y=n
+H2:y=x+n where x is bern(.5) with values +1 or -1. Design a suboptimal detector.
+Ans:energy detector which estimate the variance.
+--------------------------------------------------------------------------------
+3. a) BPSK signal x = +-1, with equal probability, y = x+n, n~Uniform(-2,2). Find the optimal detector and Pe.
+b) What will be the Pe when the threshold is 0.5 instead of 0 (ans of previous 3.a)?
+c)Find the optimal detector when we have complex normal noise with individual variance as 1/2.
+d) Instead of +-1, now we have symbols at [1/sqrt(2),1/sqrt(2)] and [-1/sqrt(2),-1/sqrt(2)] and complex
+normal noise as previous. Find the optimal detector. What will be the Pe ?
+e) If we rotate y clockwise by 45 degrees, will the effect of noise be same ?
+--------------------------------------------------------------------------------
+1. Communication system with 1 antenna at the Tx and 2 antennas at the Rx. Channel gain is h1
+for one channel and h2 for another channel. Channel gains h1 and h2 are known.
+y1=h1 x + n1
+y2=h2 x + n2
+n1 , n2 ~ N(0, sigma^2)
+a) What is the best estimate of x ? (equal noise variance case)
+b) If the noise variance is not equal, then what is the best estimate of x ? How will you combine
+the two observations?
+c) If noise in the channel is coloured, then optimal estimator of x?
+d) If n1 and n2 are perfectly correlated, then what is the estimator of x ?
+--------------------------------------------------------------------------------
+3. Rate is 1but per channel use.
+For transmission, the bit 0 is mapped to x=0 and the bit 1 is mapped to x=1 and x=-1 , each with
+probability half.
+What is the optimal detector?
+--------------------------------------------------------------------------------
+7. y1= a x1 +
+bx2 +n1
+y2= bx2+
+n2..
+how do u detect
+?
+ans: joint detection
+..
+--------------------------------------------------------------------------------
+21. y1=x h1+n1,
+y2=n2 where n1 and n2 are correlated .. what is the optimal
+detector..
+--------------------------------------------------------------------------------
+24.
+y1=h11 x1 + h12 x2 +n1
+y2=h21 x1 + h22 x2+n2
+n1 and
+n2 are correlated, find the optimal
+detection..
+--------------------------------------------------------------------------------
+2. y=x+n. If x
+is BPSK +1, -1 if noise is gaussian (0,1) what is the ML
+decision region ? what is the probability of
+error.
+--------------------------------------------------------------------------------
+5. channel estimation
+--------------------------------------------------------------------------------

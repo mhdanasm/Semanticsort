@@ -1,0 +1,782 @@
+1. Consider an OFDM scenario. Assume that the frequencies used in the transmitter side are exactly
+aligned according to the carrier frequency f_c, but those in the receiver side are shifted exactly by a
+small number. How do the equations vary in this case?
+
+--------------------------------------------------------------------------------
+1. Draw the constellation of BPSK anti-modal and BPSK-orthogonal. If we have AWGN,
+what scheme is better. (I told the first one. They asked to give a proof.)
+--------------------------------------------------------------------------------
+2. In an OFDM, given a fixed Bandwith, is it good to use 64 frequencies or 128 frequencies
+under the ideal assumption of fully flat channel. Which will give more data rate.
+--------------------------------------------------------------------------------
+8. What is single carrier freq. domain equalization. Why is OFDM advantageous over it..
+--------------------------------------------------------------------------------
+7. explain timing sync in OFDM, schmidl cox...
+--------------------------------------------------------------------------------
+13. OFDM let a channel have no multipaths..so just 1 tap h(0).. let the number of carriers be
+--------------------------------------------------------------------------------
+4. Ideas for low throughput
+why SCFDMA in uplink, PHFICH channel frequencies, what happens in MRC, LTE call
+procedure.
+--------------------------------------------------------------------------------
+7. OFDM qns: cyclic prefix. What is the advantage. Why not 0s instead of CP if avoiding inter
+OFDM symbols is the goal. What are the disadvantages with CP?
+--------------------------------------------------------------------------------
+1) Basic digital communication questions: Digital Modulations especially a comparison of
+various schemes.knowledge of bers at specific snrs Coding schemes and why it helps
+increase throughput in spite of introducing redundancy.(linear block codes and coding with
+memory)Timing synchronization and carrier recovery-why is it necessary and how to
+accomplish this. how to mitigate ISI.comparison between ofdm and equalizers. which one to
+prefer and why? eye diagram-its significance.capacity of channels, sphere packing ,etc.
+--------------------------------------------------------------------------------
+7.OFDM frequency offset
+--------------------------------------------------------------------------------
+8.OFDM timing synchronisation
+--------------------------------------------------------------------------------
+8. Explain OFDM.
+--------------------------------------------------------------------------------
+11. What type of multiplexing is used in LTE is uplink and downlink?
+LTE Downlink will use OFDMA and Uplink will use SCFDMA because of PAPR problem.
+--------------------------------------------------------------------------------
+12. Why is SCFDMA used in uplink?
+Since in IFFT there is addition over of 2048 subcarriers, It leads to a high peak to
+average power ratio, which disturbs the functioning of power amplifiers. To lessen the
+effect of IFFT, a DFT block is placed before taking IFFT. This gives SCFDMA.
+--------------------------------------------------------------------------------
+13. I and Q channel?
+TBD
+--------------------------------------------------------------------------------
+14. What is a resource block? What is subcarrier spacing in LTE? Why is scalable
+bandwidth possible in LTE?
+Scalable bandwidth is possible in LTE because it uses OFDMA waveform, with many
+closely spaced orthogonal subcarriers. By varying the number of these subcarriers,
+bandwidth being used can be varied.
+--------------------------------------------------------------------------------
+15. What is TDMA and FDMA? Which one is better?
+Benefits or advantages of TDMA
+Following are the benefits or advantages of TDMA:
+➨Here stations transmit on single frequency (say 'f1') but at different time instants.
+Likewise they receive on another frequency (say 'f2') at different time slots. As TDMA
+makes efficient use of the spectrum, more number of users can use same spectrum than
+FDMA system.
+➨The operational costs of TDMA networks are lower compare to traditional FDMA
+network.
+➨The different types of traffic e.g. voice, data and video are transmitted using TDMA
+technique as this require different data rates which can be easily achieved using
+allocation of multiple time slots.
+➨The resources are utilized effectively as per need basis and hence battery life can be
+enhanced.
+➨It can be used along with DAMA to utilize frequency/time resources efficiently on need
+basis.
+Drawbacks or disadvantages of TDMA
+Following are the disadvantages of TDMA:
+➨Network and spectrum planning require more efforts.
+➨Multipath interference affects call quality.
+➨Switching from one base station cell to the other cell results into dropped calls.
+Benefits or advantages of FDMA
+Following are the benefits or advantages of FDMA:
+➨It allocates dedicated frequencies to different stations. Moreover there are separate
+bands for both uplink and downlink. Hence stations transmit and receive continuosly at
+their allocated frequencies.
+➨It is very simple to implement with respect to hardware resources.
+➨FDMA is efficient when constant traffic is required to be managed with less number of
+user population.
+Drawbacks or disadvantages of FDMA
+Following are the disadvantages of FDMA:
+➨In FDMA, frequencies are allocated permanently and hence spectrum will be wasted
+when stations are not transmitting or receiving.
+➨Network and spectrum planning is cumbersome and time consuming.
+➨It uses guard bands to prevent interference. This wastes very useful and scarce
+frequency resources.
+➨It requires RF filters to meet stringent adjacent channel rejection specifications. This
+increases cost of the system.
+➨Maximum bit rate per channel is constant and hence can not be used for varying data
+rate requirements as per QoS and priorities.
+--------------------------------------------------------------------------------
+18. What is CDMA? Expression for SNR? What is spreading length, spreading gain? How
+many users can be served in CDMA? Explain power control in CDMA?
+--------------------------------------------------------------------------------
+31. Start making the LTE chain and explain its each block?
+--------------------------------------------------------------------------------
+32. Do you know how to reduce delay spreads?
+Here are some Questions from seniors asked in Qualcomm interview ............. Enjoy.....
+pranav's qualcomm bangalore phone interview questions:
+--------------------------------------------------------------------------------
+36. Draw the constellation of BPSK anti-modal and
+BPSK-orthognal. If we have AWGN, what scheme is better.
+I told the first one. They asked to give a proof.
+--------------------------------------------------------------------------------
+49. In an OFDM, given a fixed bandwith, is it good to use 64
+frequencies or 128 frequencies under the ideal assumption of
+fully flat channel. Which will give more data Rate.
+Having 128 tones means higher sampling rate because it is N*deltaf, means more
+samples need to be sent per second, which will need more bandwidth.
+Since BW is limited and channel is frequency flat, 64 should be
+preferred to avoid this problem
+--------------------------------------------------------------------------------
+96. what is single carrier freq domain equalization.. why is ofdm advantageous
+over it..
+--------------------------------------------------------------------------------
+126. explain timing sync.in OFDM, schmidl
+cox...
+--------------------------------------------------------------------------------
+132. ofdm..
+let a channel have no multipaths..so just 1 tap h(0).. let
+the number of carriers be 1200.. there are 200 equi spaced
+pilots.. at output take these 200 points and take a 256
+point idft ... how many non zero samples will be there
+?
+soln : as only one
+tap, H(k)= h(0) for all k=0,1..,1199. So the channel
+corresponding to 200 equi spaced pilots in frequency domain
+is h(0). as u are taking a 256 point idft,pad with zeros..
+so this is like a rectangular pulse.. and idft is sinc..
+hence all the samples are non zero..
+--------------------------------------------------------------------------------
+149. why SCFDMA in uplink, PCFICH channel
+frequencies, what happens in MRC, LTE call procedure.
+--------------------------------------------------------------------------------
+156. OFDM qns: cyclic prefix. what is
+the advantage. why not 0s instead of CP if avoiding inter
+ofdm symbol is the goal. what are the disadvantages with
+CP.
+With adding CP we ensure that linear convolution becomes circular
+convolution, which will not be possible when zero padding.
+--------------------------------------------------------------------------------
+158) Basic
+digital communication questions:Digital
+Modulations especially a comparison of various
+schemes.knowledge of bers at specific snrs
+Coding schemes and why it helps increase throughput in spite of
+Introducing redundancy.(linear block codes and coding with
+memory). Timing synchronization and carrier recovery-why is it
+necessary and
+how to accomplish this.
+how to mitigate ISI.
+comparison between ofdm and equalizers. which one to prefer
+and why?
+eye diagram-its significance.
+capacity of
+channels, sphere packing ,etc.
+--------------------------------------------------------------------------------
+165. OFDM
+Timing synchronisation offset, frequency
+offset
+--------------------------------------------------------------------------------
+166. Gautham
+Derive power spectral density from autocorrelation function.
+Derive signal to noise ratio for ADC.
+MAP rule
+ML rule
+Maximum Likelihood sequence detection
+Viterbi decoding of ISI
+OFDM frequency offset
+OFDM timing synchronisation
+MRC
+combining with different noise variances.
+--------------------------------------------------------------------------------
+4. Explain cdma.
+--------------------------------------------------------------------------------
+6. Some other Questions on CDMA.
+--------------------------------------------------------------------------------
+Qualcomm (Modem System Engineer):
+4 rounds 45-60 min each + 1 HR round 10 min
+1st Round:
+--------------------------------------------------------------------------------
+6. In OFDM, what is the symbol rate if we increase the number of subcarriers keeping the
+bandwidth same?
+--------------------------------------------------------------------------------
+7. What is Cyclic Prefix in OFDM? Why do we need it?
+--------------------------------------------------------------------------------
+4. OFDM block diagram.
+a) In what kind of channel scenario is OFDM
+suitable for?
+b) Why do we apend CP ? Explain mathematically.
+c) Instead of CP we append zeros. How will it change the operation of the system?
+--------------------------------------------------------------------------------
+8. a)What is the dft of an upsampled sequence upsampled by a factor of 2.?
+b) effect of zero padding on dft of a sequence.
+Virus-free. www.avast.com
+On Sun, Mar 11, 2018 at 4:40 PM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+pranav's bangalore qcomm onsite qns attached
+On Wed, Feb 28, 2018 at 7:26 PM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+pranav's qualcomm bangalore phone interview questions:
+--------------------------------------------------------------------------------
+6. x = [x_1 x_2 .... x_n] has DFT X. Find the DFT of [x_1 0 x_3 0 .... x_(n-1) 0] in terms of X.
+On Thu, Jan 25, 2018 at 12:33 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+Qualcomm WLAN Bangalore on-site interview- qns. by aditi
+On Mon, Jan 8, 2018 at 6:06 PM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+arup bangalore phone qns:
+interviewer: ashutosh agarwal
+https://mail.google.com/mail/u/0?ik=668d187836&view=pt&search=all&permmsgid=msg-f%3A1604492188053487035&dsqt=1&simpl=msg-f%3… 2/22
+11/18/2018 IIT Madras Electrical Engineering Mail - Fwd: qualcomm campus test questions
+--------------------------------------------------------------------------------
+3. code for
+factorial
+@arijit: were there any more
+questions ?
+On Sun, Dec 3, 2017 at 1:00
+PM, Sundaram R M <sundaram.rm@gmail.com>
+wrote:
+Superb
+Sudharsan.
+On Sunday,
+December 3, 2017, davis kachappilly neema <kdneema@gmail.com>
+wrote:
+Macha, you are a gem! Thanks!
+On Sun,
+Dec 3, 2017 at 3:18 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+From Swamy: marvel,
+pune... only person to get... dsp profile...
+The interviewers were very
+helpful. They were very patient and gave ample time for
+every question. They helped with terminology and formulas,
+when ever i got stuck.
+Primary focus is DSP, Probability.
+In additon to that there are good number of questions on
+Digi comm, and concepts of MIMO and OFDM.
+First round:
+--------------------------------------------------------------------------------
+1.
+Draw the constellation of BPSK anti-modal and
+BPSK-orthognal. If we have AWGN, what scheme is
+better.
+I told the
+first one. They asked to give a proof.
+--------------------------------------------------------------------------------
+2. In an
+OFDM, given a fixed bandwith, is it good to use 64
+frequencies or 128 frequencies under the ideal assumption of
+fully flat channel. Which will give more data
+rate.
+--------------------------------------------------------------------------------
+8. what is single
+https://mail.google.com/mail/u/0?ik=668d187836&view=pt&search=all&permmsgid=msg-f%3A1604492188053487035&dsqt=1&simpl=msg-f%… 11/22
+11/18/2018 IIT Madras Electrical Engineering Mail - Fwd: qualcomm campus test questions
+carrier freq domain equalization.. why is ofdm advantageous
+over it..
+--------------------------------------------------------------------------------
+7. explain timing sync.in OFDM, schmidl
+cox...
+--------------------------------------------------------------------------------
+13. ofdm..
+let a channel have no multipaths..so just 1 tap h(0).. let
+the number of carriers be 1200.. there are 200 equi spaced
+pilots.. at output take these 200 points and take a 256
+point idft ... how many non zero samples will be there
+?
+soln : as only one
+tap, H(k)= h(0) for all k=0,1..,1199. So the channel
+corresponding to 200 equi spaced pilots in frequency domain
+is h(0). as u are taking a 256 point idft,pad with zeros..
+so this is like a rectangular pulse.. and idft is sinc..
+hence all the samples are non zero..
+--------------------------------------------------------------------------------
+4. Ideas for low throughput
+why SCFDMA in uplink, PHFICH channel
+frequencies, what happens in MRC, LTE call procedure.
+--------------------------------------------------------------------------------
+7. OFDM qns: cyclic prefix. what is
+the advantage. why not 0s instead of CP if avoiding inter
+ofdm symbol is the goal. what are the disadvantages with
+CP.
+--------------------------------------------------------------------------------
+1) Basic
+digital communication questions:Digital
+Modulations especially a comparison of various
+schemes.knowledge of bers at specific snrs
+Coding
+schemes and why it helps increase throughput in spite of
+introducing
+redundancy.(linear block codes and coding with
+memory)
+Timing
+synchronization and carrier recovery-why is it necessary and
+how to accomplish this.
+how to mitigate ISI.
+comparison between ofdm and equalizers. which one to prefer
+and why?
+eye diagram-its significance.
+capacity of
+channels, sphere packing ,etc.
+--------------------------------------------------------------------------------
+8. what is single carrier freq domain equalization.. why is ofdm advantageous over it..
+--------------------------------------------------------------------------------
+7. explain timing sync.in OFDM, schmidl cox...
+--------------------------------------------------------------------------------
+13. ofdm.. let a channel have no multipaths..so just 1 tap h(0).. let the number of carriers be
+--------------------------------------------------------------------------------
+4. Ideas for low throughput
+• why SCFDMA in uplink, PHFICH channel frequencies, what happens in MRC, LTE
+call procedure.
+--------------------------------------------------------------------------------
+7. OFDM qns: cyclic prefix. what is the advantage. why not 0s instead of CP if avoiding inter
+ofdm symbol is the goal. what are the disadvantages with CP.
+--------------------------------------------------------------------------------
+1) Basic digital communication questions:
+Digital Modulations especially a comparison of various schemes.knowledge of bers at
+specific snrs
+Coding schemes and why it helps increase throughput in spite of introducing
+redundancy.(linear block codes and coding with memory)
+Timing synchronization and carrier recovery-why is it necessary and how to accomplish this.
+how to mitigate ISI. comparison between ofdm and equalizers. which one to prefer and why?
+eye diagram-its significance.
+capacity of channels, sphere packing ,etc.
+--------------------------------------------------------------------------------
+5) hat is ttu
+Oifovm RV
+tolloco
+,,2 3
+all
+e(t)
+FT
+ola
+)
+Tai (t)
+(tveplneid)
+8 psk i ,
+solocos
+where
++n
+ostiGion
+aponunta
+hich folloro
+R.v
+with man 1 w is e|y
+cisjon ujon odfeef
+8PS ymbol aqal
+pugil t
+asSume
+00
+1
+CpftoA
+Option
+/tme
+ndbit in whieh of
+we noud
+Th opTicn wl e Minim um pobakilily
+teliog bt dhy
+,(o,) , D, ale
+. how
+you w deeCoolo
+t Covanuni
+Comelnte
+thau
+n
+You deeode
+. thoud
+o loued
+usTiorn Cenverh
+ohite
+dsti 6ded
+R-y
+Gtuhan
+oh od
+u 1
+VoaLA
+6L 3,31 cOth 1t)
+ple e
+Sam
+O you
+Mon Uform Samplvg
+Hlint
+DFOM basics
+--------------------------------------------------------------------------------
+1. Draw the constellation of BPSK anti-modal and BPSK-orthogonal. If we have AWGN,
+what scheme is better. (I told the first one. They asked to give a proof.)
+--------------------------------------------------------------------------------
+2. In an OFDM, given a fixed Bandwith, is it good to use 64 frequencies or 128 frequencies
+under the ideal assumption of fully flat channel. Which will give more data rate.
+--------------------------------------------------------------------------------
+8. What is single carrier freq. domain equalization. Why is OFDM advantageous over it..
+--------------------------------------------------------------------------------
+7. explain timing sync in OFDM, schmidl cox...
+--------------------------------------------------------------------------------
+13. OFDM let a channel have no multipaths..so just 1 tap h(0).. let the number of carriers be
+--------------------------------------------------------------------------------
+4. Ideas for low throughput
+why SCFDMA in uplink, PHFICH channel frequencies, what happens in MRC, LTE call
+procedure.
+--------------------------------------------------------------------------------
+7. OFDM qns: cyclic prefix. What is the advantage. Why not 0s instead of CP if avoiding inter
+OFDM symbols is the goal. What are the disadvantages with CP?
+--------------------------------------------------------------------------------
+1) Basic digital communication questions: Digital Modulations especially a comparison of
+various schemes.knowledge of bers at specific snrs Coding schemes and why it helps
+increase throughput in spite of introducing redundancy.(linear block codes and coding with
+memory)Timing synchronization and carrier recovery-why is it necessary and how to
+accomplish this. how to mitigate ISI.comparison between ofdm and equalizers. which one to
+prefer and why? eye diagram-its significance.capacity of channels, sphere packing ,etc.
+--------------------------------------------------------------------------------
+7.OFDM frequency offset
+--------------------------------------------------------------------------------
+8.OFDM timing synchronisation
+--------------------------------------------------------------------------------
+5) hat is ttu
+Oifovm RV
+tolloco
+,,2 3
+all
+e(t)
+FT
+ola
+)
+Tai (t)
+(tveplneid)
+8 psk i ,
+solocos
+where
++n
+ostiGion
+aponunta
+hich folloro
+R.v
+with man 1 w is e|y
+cisjon ujon odfeef
+8PS ymbol aqal
+pugil t
+asSume
+00
+1
+CpftoA
+Option
+/tme
+ndbit in whieh of
+we noud
+Th opTicn wl e Minim um pobakilily
+teliog bt dhy
+,(o,) , D, ale
+. how
+you w deeCoolo
+t Covanuni
+Comelnte
+thau
+n
+You deeode
+. thoud
+o loued
+usTiorn Cenverh
+ohite
+dsti 6ded
+R-y
+Gtuhan
+oh od
+u 1
+VoaLA
+6L 3,31 cOth 1t)
+ple e
+Sam
+O you
+Mon Uform Samplvg
+Hlint
+DFOM basics
+--------------------------------------------------------------------------------
+Q2. Designing of OFDM system. How will we design OFDM when given a
+particular value of N. What parameters we have to keep in mind? Value of N
+depends on the delay spread, coherence bandwidth. Was required to think in this
+particular direction. Also keep in mind regarding coherence time for estimation
+and doppler spread for movement of receivers.
+--------------------------------------------------------------------------------
+6. x = [x_1 x_2 .... x_n] has DFT X. Find the DFT of [x_1 0 x_3 0 .... x_(n-1) 0] in terms of X.
+On Thu, Jan 25, 2018 at 12:33 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+Qualcomm WLAN Bangalore on-site interview- qns. by aditi
+On Mon, Jan 8, 2018 at 6:06 PM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+arup bangalore phone qns:
+interviewer: ashutosh agarwal
+--------------------------------------------------------------------------------
+3. code for
+factorial
+@arijit: were there any more
+questions ?
+On Sun, Dec 3, 2017 at 1:00
+PM, Sundaram R M <sundaram.rm@gmail.com>
+wrote:
+Superb
+Sudharsan.
+On Sunday,
+December 3, 2017, davis kachappilly neema <kdneema@gmail.com>
+wrote:
+Macha, you are a gem! Thanks!
+On Sun,
+Dec 3, 2017 at 3:18 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+From Swamy: marvel,
+pune... only person to get... dsp profile...
+The interviewers were very
+helpful. They were very patient and gave ample time for
+every question. They helped with terminology and formulas,
+when ever i got stuck.
+Primary focus is DSP, Probability.
+In additon to that there are good number of questions on
+Digi comm, and concepts of MIMO and OFDM.
+First round:
+--------------------------------------------------------------------------------
+1.
+Draw the constellation of BPSK anti-modal and
+BPSK-orthognal. If we have AWGN, what scheme is
+better.
+I told the
+first one. They asked to give a proof.
+--------------------------------------------------------------------------------
+2. In an
+OFDM, given a fixed bandwith, is it good to use 64
+frequencies or 128 frequencies under the ideal assumption of
+fully flat channel. Which will give more data
+rate.
+--------------------------------------------------------------------------------
+8. what is single
+carrier freq domain equalization.. why is ofdm advantageous
+over it..
+--------------------------------------------------------------------------------
+7. explain timing sync.in OFDM, schmidl
+cox...
+--------------------------------------------------------------------------------
+13. ofdm..
+let a channel have no multipaths..so just 1 tap h(0).. let
+the number of carriers be 1200.. there are 200 equi spaced
+pilots.. at output take these 200 points and take a 256
+point idft ... how many non zero samples will be there
+?
+soln : as only one
+tap, H(k)= h(0) for all k=0,1..,1199. So the channel
+corresponding to 200 equi spaced pilots in frequency domain
+is h(0). as u are taking a 256 point idft,pad with zeros..
+so this is like a rectangular pulse.. and idft is sinc..
+hence all the samples are non zero..
+--------------------------------------------------------------------------------
+4. Ideas for low throughput
+why SCFDMA in uplink, PHFICH channel
+frequencies, what happens in MRC, LTE call procedure.
+--------------------------------------------------------------------------------
+7. OFDM qns: cyclic prefix. what is
+the advantage. why not 0s instead of CP if avoiding inter
+ofdm symbol is the goal. what are the disadvantages with
+CP.
+--------------------------------------------------------------------------------
+1) Basic
+digital communication questions:Digital
+Modulations especially a comparison of various
+schemes.knowledge of bers at specific snrs
+Coding
+schemes and why it helps increase throughput in spite of
+introducing
+redundancy.(linear block codes and coding with
+memory)
+Timing
+synchronization and carrier recovery-why is it necessary and
+how to accomplish this.
+how to mitigate ISI.
+comparison between ofdm and equalizers. which one to prefer
+and why?
+eye diagram-its significance.
+capacity of
+channels, sphere packing ,etc.
+--------------------------------------------------------------------------------
+Ttieuwe Nuayas ladkamuoli
+iven u &ustams
+)
+,
+Outfouke tah ok hAlpot &ygtus 1
+Aame Ous npu
+Y,I)*]
+mun e mak &weha
+" n. he was akuwg abut wa
+houdbe eamemey ange M &
++w
+A
+MA3
+No, )
+nd, e1, 4) what uy held be he
+Hhwshokol Ho cduteoi en ?
+oap ebrble.
+y-0
+t4
+y 40 z-1
+yo
+F o
+olove áyetem , vmbutt MMSE ehnale
+tomu Aomu non -nLa yunhon
+ta
+G n hou pat. DrUmhu el ou as
+w@imuum muuun enLe
+Snl,Y-. pot3
+nopy ot
+mevm
+hi enthe pdt
+Raud
+mh'alM Akd abaut he thenthesis
+wk
+Givay BAM Md PAM. wdueha
+wwich hos uy BER ael oauko
+en amihed.
+Hew OFDM wnned ulouowd hammel
+o at band dhawnt Ihew about uclic
+Gipen , nN[01)
+olpobilk
+we Hhin M tovatt, MAP wimate (doin)
+bwvn Ong ML &vd AP, which oive botter
+eymate
+M MLu atu yo 4
+MAP unmatt, y7 L leg a t1
+elthin
+MAY batttn Man ML wt whm
+Per, 0 n MAP stimate wtha e
+bER but ML tmato gds B¬R
+MotetHl Probbmo tou gate
+Eatencien Mo- Hu roblom e 10ak
+Q8ats bdnd m Cnly 1ei
+1 gotas
+goke bes a buhnd.Gtoe obob eblity
+Autahdng otu ohhcdat
+10
+ound
+Pulluyakod d
+alankay
+Tibbvewe4
+10
+10
+(MH)
+Speetum a bo be Aawalselwin fu kesolution
+M
+0KHz
+C
+houu mamy sdmlles Cweuld b hL As 20 1-%66)
+0X1 o3
+w b e fA As f,2oMt
+Whot
+(A ne e p
+) .
+TTiai dwaion onal
+S Lay a t 2000 Rawplus -20x10
+DHz. wht
+Heveuh we want
+AhsdDe dlenu fr tus
+Benply.
+odosp &ere
+e a domarw
+Only wb 1ouut eve 3anges
+Owehagnng 3 sawmu
+2 att pe pe bst
+sputoun LooM e
+w l
+Nhot
+at y
+w manbm w tlen
+notch
+Kd e aoo by
+u t Gold pals at /4.
+a
+ooldng /4 at sw).
+& nea
+--------------------------------------------------------------------------------
+4. OFDM block diagram.
+a) In what kind of channel scenario is OFDM
+suitable for?
+b) Why do we apend CP ? Explain mathematically.
+c) Instead of CP we append zeros. How will it change the operation of the system?
+--------------------------------------------------------------------------------
+8. a)What is the dft of an upsampled sequence upsampled by a factor of 2.?
+b) effect of zero padding on dft of a sequence.
+Virus-free. www.avast.com
+On Sun, Mar 11, 2018 at 4:40 PM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+pranav's bangalore qcomm onsite qns attached
+On Wed, Feb 28, 2018 at 7:26 PM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+pranav's qualcomm bangalore phone interview questions:
+--------------------------------------------------------------------------------
+6. x = [x_1 x_2 .... x_n] has DFT X. Find the DFT of [x_1 0 x_3 0 .... x_(n-1) 0] in terms of X.
+On Thu, Jan 25, 2018 at 12:33 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+Qualcomm WLAN Bangalore on-site interview- qns. by aditi
+On Mon, Jan 8, 2018 at 6:06 PM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+arup bangalore phone qns:
+interviewer: ashutosh agarwal
+https://mail.google.com/mail/u/0?ik=668d187836&view=pt&search=all&permmsgid=msg-f%3A1604492188053487035&dsqt=1&simpl=msg-f%3… 2/22
+11/18/2018 IIT Madras Electrical Engineering Mail - Fwd: qualcomm campus test questions
+--------------------------------------------------------------------------------
+3. code for
+factorial
+@arijit: were there any more
+questions ?
+On Sun, Dec 3, 2017 at 1:00
+PM, Sundaram R M <sundaram.rm@gmail.com>
+wrote:
+Superb
+Sudharsan.
+On Sunday,
+December 3, 2017, davis kachappilly neema <kdneema@gmail.com>
+wrote:
+Macha, you are a gem! Thanks!
+On Sun,
+Dec 3, 2017 at 3:18 AM, Sudharsan Parthasarathy <pras.1989@gmail.com> wrote:
+From Swamy: marvel,
+pune... only person to get... dsp profile...
+The interviewers were very
+helpful. They were very patient and gave ample time for
+every question. They helped with terminology and formulas,
+when ever i got stuck.
+Primary focus is DSP, Probability.
+In additon to that there are good number of questions on
+Digi comm, and concepts of MIMO and OFDM.
+First round:
+--------------------------------------------------------------------------------
+1.
+Draw the constellation of BPSK anti-modal and
+BPSK-orthognal. If we have AWGN, what scheme is
+better.
+I told the
+first one. They asked to give a proof.
+--------------------------------------------------------------------------------
+2. In an
+OFDM, given a fixed bandwith, is it good to use 64
+frequencies or 128 frequencies under the ideal assumption of
+fully flat channel. Which will give more data
+rate.
+--------------------------------------------------------------------------------
+8. what is single
+https://mail.google.com/mail/u/0?ik=668d187836&view=pt&search=all&permmsgid=msg-f%3A1604492188053487035&dsqt=1&simpl=msg-f%… 11/22
+11/18/2018 IIT Madras Electrical Engineering Mail - Fwd: qualcomm campus test questions
+carrier freq domain equalization.. why is ofdm advantageous
+over it..
+--------------------------------------------------------------------------------
+7. explain timing sync.in OFDM, schmidl
+cox...
+--------------------------------------------------------------------------------
+13. ofdm..
+let a channel have no multipaths..so just 1 tap h(0).. let
+the number of carriers be 1200.. there are 200 equi spaced
+pilots.. at output take these 200 points and take a 256
+point idft ... how many non zero samples will be there
+?
+soln : as only one
+tap, H(k)= h(0) for all k=0,1..,1199. So the channel
+corresponding to 200 equi spaced pilots in frequency domain
+is h(0). as u are taking a 256 point idft,pad with zeros..
+so this is like a rectangular pulse.. and idft is sinc..
+hence all the samples are non zero..
+--------------------------------------------------------------------------------
+4. Ideas for low throughput
+why SCFDMA in uplink, PHFICH channel
+frequencies, what happens in MRC, LTE call procedure.
+--------------------------------------------------------------------------------
+7. OFDM qns: cyclic prefix. what is
+the advantage. why not 0s instead of CP if avoiding inter
+ofdm symbol is the goal. what are the disadvantages with
+CP.
+--------------------------------------------------------------------------------
+1) Basic
+digital communication questions:Digital
+Modulations especially a comparison of various
+schemes.knowledge of bers at specific snrs
+Coding
+schemes and why it helps increase throughput in spite of
+introducing
+redundancy.(linear block codes and coding with
+memory)
+Timing
+synchronization and carrier recovery-why is it necessary and
+how to accomplish this.
+how to mitigate ISI.
+comparison between ofdm and equalizers. which one to prefer
+and why?
+eye diagram-its significance.
+capacity of
+channels, sphere packing ,etc.
+--------------------------------------------------------------------------------
